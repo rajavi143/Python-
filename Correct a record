@@ -1,0 +1,4 @@
+marks1=[78,85,62,90,71]
+marks1[2]=95
+marks1[-1]=88
+print(marks1)
