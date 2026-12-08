@@ -1,0 +1,6 @@
+temperature = [31,29,34,36,30]
+maximum = temperature[2]
+for i in temperature:
+    if i > maximum:
+        maximum = i
+print("Maximum:", maximum)
