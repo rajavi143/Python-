@@ -1,0 +1,3 @@
+Votes=['A','B','A','C','A','B']
+A_votes=Votes.count('A')
+print("Votes A: ",A_votes)
