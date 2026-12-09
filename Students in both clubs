@@ -1,0 +1,7 @@
+nG1=['Asha','Ravi','Meena','Karan']
+nG2=['Meena','Divya','Ravi']
+nG1G2=[]
+for i in nG1:
+    if i in nG2:
+        nG1G2.append(i)
+print("Both club members: ",nG1G2)
