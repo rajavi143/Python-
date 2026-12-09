@@ -1,0 +1,10 @@
+List=[10,15,22,7,8,9]
+even=[]
+odd=[]
+for i in range(len(List)):
+    if List[i]%2==0:
+        even.append(List[i])
+    else:
+        odd.append(List[i])
+print("Even: ",even)
+print("Odd: ",odd)
