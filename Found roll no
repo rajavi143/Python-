@@ -1,0 +1,10 @@
+roll_no=[101,105,102,108,103]
+found=107
+for i in roll_no:
+    if(i==found):
+        print("Found: ",i)
+        break
+else:
+    print("Not Found",i)
+        
+
