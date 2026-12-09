@@ -1,0 +1,4 @@
+areas = [1, 2, 3, 4, 5]
+for i in range(len(areas)):
+    areas[i] = areas[i]**2
+print("Square areas:", areas)
