@@ -1,0 +1,8 @@
+LIST=[4,2,4,7,4]
+found1=4
+for i in range(len(LIST)):
+    if LIST[i]==found1:
+        print("Position: ",i)
+    else:
+        pass
+
