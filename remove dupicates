@@ -1,0 +1,6 @@
+n5=[101,105,102,105,103,101]
+result=[]
+for i in n5:
+    if i not in result:
+        result.append(i)
+print("Result: ",result)
