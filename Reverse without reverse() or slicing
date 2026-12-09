@@ -1,0 +1,5 @@
+List1=[1,2,3,4,5]
+rev=[]
+for i in range(len(List1)-1,-1,-1):
+    rev.append(List1[i])
+print("List: ",rev)
