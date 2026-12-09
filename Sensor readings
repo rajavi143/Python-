@@ -1,0 +1,5 @@
+S_readings = [12, -5, 8, -1, 20]
+for i in range(len(S_readings)):
+    if S_readings[i] < 0:
+        S_readings[i] = 0
+print(S_readings)
