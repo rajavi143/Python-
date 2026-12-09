@@ -1,0 +1,7 @@
+minimum = temperature[0]
+
+for i in temperature:
+    if i < minimum:
+        minimum = i
+
+print("Minimum:", minimum)
