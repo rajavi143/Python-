@@ -1,0 +1,6 @@
+n6=[4,1,2,1,2]
+res=[]
+for i in n6:
+    if i not in res:
+        res.append(i)
+print(res)
