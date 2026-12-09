@@ -1,0 +1,10 @@
+marks2=[78,45,90,33,67,82]
+pass_count=0
+fail_count=0
+for i in marks2:
+    if i>60:
+        pass_count+=1
+    else:
+        fail_count+=1
+print("Pass: ",pass_count)
+print("Fail: ",fail_count)
